@@ -9,7 +9,7 @@ var KLZ = {
   BOT: '',        // Kolizey bot username (@ siz), masalan: 'kolizey_uz_bot'
   FLOW: 'qolip',  // bot yo'nalish ID si bilan bir xil bo'lsin
   TRACK: '',      // 'https://geron-wheat.vercel.app/api/hook/tgbot/<kolizey hook>/track'
-  PIXEL: '',      // Kolizey Pixel (dataset) ID
+  PIXEL: '1055971382777882',      // Kolizey Pixel (dataset) ID
   CALL: '',       // 'https://geron-wheat.vercel.app/api/call/<kolizey call key>'
   PHONE: '',      // '+998XXXXXXXXX' — bo'sh bo'lsa qo'ng'iroq tugmalari yashiriladi
   PHONE_TXT: ''   // ko'rinadigan shakli, masalan '(90) 123-45-67'
