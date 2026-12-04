@@ -52,3 +52,6 @@ footer{background:var(--dark);color:#a99d8c;font-size:13px;padding:0 0 22px}
 footer .wrap{display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.1);padding-top:18px}
 @media (max-width:900px){.g4{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr}.hgrid{grid-template-columns:1fr}.hart{display:none}}
 @media (max-width:640px){.g4,.g3{grid-template-columns:1fr}.btn{width:100%;min-width:0}section{padding:40px 0}.hacts .btn.ghost{display:none}.prod .im{height:150px}}
+
+.logo img{display:block;height:44px;width:auto}
+@media(max-width:560px){.logo img{height:36px}}
