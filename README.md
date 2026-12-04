@@ -1,5 +1,7 @@
 # Kolizey sayti (sayt → Telegram bot voronkasi)
 
+Sayt: https://kolizey.vercel.app
+
 Chindan avtokran sayti asosida qurilgan statik sayt (HTML + CSS + vanilla JS). Vercel'ga push qilinganda avtomatik deploy bo'ladi.
 
 ## Ishga tushirish uchun to'ldiriladigan sozlamalar — `site.js` boshidagi `KLZ`
