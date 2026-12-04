@@ -6,11 +6,11 @@
 //
 // ===== SOZLAMALAR: bot va Geron kalitlari tayyor bo'lganda shu yerni to'ldiring =====
 var KLZ = {
-  BOT: '',        // Kolizey bot username (@ siz), masalan: 'kolizey_uz_bot'
+  BOT: 'kolizeyuz_bot',        // Kolizey bot username (@ siz), masalan: 'kolizey_uz_bot'
   FLOW: 'qolip',  // bot yo'nalish ID si bilan bir xil bo'lsin
-  TRACK: '',      // 'https://geron-wheat.vercel.app/api/hook/tgbot/<kolizey hook>/track'
+  TRACK: 'https://geron-wheat.vercel.app/api/hook/tgbot/9f989021351485a69d8071a03df96389/track',      // 'https://geron-wheat.vercel.app/api/hook/tgbot/<kolizey hook>/track'
   PIXEL: '1055971382777882',      // Kolizey Pixel (dataset) ID
-  CALL: '',       // 'https://geron-wheat.vercel.app/api/call/<kolizey call key>'
+  CALL: 'https://geron-wheat.vercel.app/api/call/8ad1b62529e04498a19bfa95b36c22e8',       // 'https://geron-wheat.vercel.app/api/call/<kolizey call key>'
   PHONE: '',      // '+998XXXXXXXXX' — bo'sh bo'lsa qo'ng'iroq tugmalari yashiriladi
   PHONE_TXT: ''   // ko'rinadigan shakli, masalan '(90) 123-45-67'
 };
