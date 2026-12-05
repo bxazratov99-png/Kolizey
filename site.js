@@ -11,8 +11,8 @@ var KLZ = {
   TRACK: 'https://geron-wheat.vercel.app/api/hook/tgbot/9f989021351485a69d8071a03df96389/track',      // 'https://geron-wheat.vercel.app/api/hook/tgbot/<kolizey hook>/track'
   PIXEL: '1055971382777882',      // Kolizey Pixel (dataset) ID
   CALL: 'https://geron-wheat.vercel.app/api/call/8ad1b62529e04498a19bfa95b36c22e8',       // 'https://geron-wheat.vercel.app/api/call/<kolizey call key>'
-  PHONE: '',      // '+998XXXXXXXXX' — bo'sh bo'lsa qo'ng'iroq tugmalari yashiriladi
-  PHONE_TXT: ''   // ko'rinadigan shakli, masalan '(90) 123-45-67'
+  PHONE: '+998958007029',      // '+998XXXXXXXXX' — bo'sh bo'lsa qo'ng'iroq tugmalari yashiriladi
+  PHONE_TXT: '(95) 800-70-29'   // ko'rinadigan shakli, masalan '(90) 123-45-67'
 };
 // ====================================================================================
 
